@@ -29,6 +29,7 @@
     ".github/workflows/",
     ".github/governance/",
     "lib/",
-    "scripts/"
+    "scripts/",
+    "main.js"
   ]
 }
