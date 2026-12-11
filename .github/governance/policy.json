@@ -28,8 +28,8 @@
   "owner_approval_paths": [
     ".github/workflows/",
     ".github/governance/",
-    "lib/",
     "scripts/",
-    "main.js"
+    "main.js",
+    "lib/"
   ]
 }
