@@ -62,7 +62,7 @@ node tests/test_auth_code_extraction.js
 | `GCP_SECRET_ID` | Yes (Secret) | none | Secret Manager secret to update. |
 | `GCP_SA_KEY` | No | ambient credentials | Legacy option for local callers using a service account key. |
 | `GCP_SECRET_VERSION_RETENTION` | No | `1` | Number of secret versions to keep; older versions are permanently destroyed and cannot be restored. |
-| `TELEGRAM_TOKEN` | For workflow alerts | `TG_TOKEN` | Unified Telegram bot token (QSL 资产管家 bot). |
+| `TELEGRAM_TOKEN` | For workflow alerts | `TELEGRAM_BOT_TOKEN` | Unified Telegram bot token (QSL 资产管家 bot). |
 | `GLOBAL_TELEGRAM_CHAT_ID` | For workflow alerts | none | Alert chat IDs, separated by commas, semicolons, or whitespace. |
 
 Configure `GCP_PROJECT_ID`, `GCP_SECRET_ID`, `GCP_WORKLOAD_IDENTITY_PROVIDER`,
@@ -77,7 +77,7 @@ alert with the workflow run link, then leaves the job failed. Alert delivery
 errors or missing bot configuration also fail the alert step. No refresh errors,
 credentials, or token responses are included in the message.
 
-Configure `TELEGRAM_TOKEN` (or the existing `TG_TOKEN`) and
+Configure `TELEGRAM_TOKEN` (or the org-level `TELEGRAM_BOT_TOKEN`) and
 `GLOBAL_TELEGRAM_CHAT_ID` as GitHub Actions secrets for the unified bot.
 Tests use simulated requests and do not send real alerts.
 
