@@ -15,7 +15,7 @@ if grep -Fq 'GCP_SA_KEY' "$workflow_file"; then
   echo "workflow must use federated Google credentials" >&2
   exit 1
 fi
-grep -Fq 'TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN || secrets.TG_TOKEN }}' "$workflow_file"
+grep -Fq 'TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}' "$workflow_file"
 grep -Fq 'GLOBAL_TELEGRAM_CHAT_ID: ${{ secrets.GLOBAL_TELEGRAM_CHAT_ID }}' "$workflow_file"
 grep -Fq 'run: node scripts/notify_refresh_failure.js' "$workflow_file"
 

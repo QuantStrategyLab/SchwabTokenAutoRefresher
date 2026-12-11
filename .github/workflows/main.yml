@@ -73,7 +73,7 @@ jobs:
         if: failure()
         run: node scripts/notify_refresh_failure.js
         env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN || secrets.TG_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
           GLOBAL_TELEGRAM_CHAT_ID: ${{ secrets.GLOBAL_TELEGRAM_CHAT_ID }}
 
       - name: Stage redacted diagnostics
