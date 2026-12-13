@@ -28,8 +28,9 @@
   "owner_approval_paths": [
     ".github/workflows/",
     ".github/governance/",
-    "scripts/",
     "main.js",
-    "lib/"
+    "lib/",
+    "package.json",
+    "package-lock.json"
   ]
 }
