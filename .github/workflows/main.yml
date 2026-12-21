@@ -87,7 +87,7 @@ jobs:
       - name: Scan diagnostics before upload
         id: scan_diagnostics
         if: failure() && steps.stage_diagnostics.outcome == 'success'
-        uses: QuantStrategyLab/.github/actions/scan-before-publish@16cf1879615971f943de930d092cc22258feb43c # No release tag published
+        uses: QuantStrategyLab/.github/actions/scan-before-publish@be09e9390b5b3ae50a94f7e9e72d2f37b5d51ca6 # No release tag published
         with:
           path: ${{ runner.temp }}/redacted-diagnostics
 
